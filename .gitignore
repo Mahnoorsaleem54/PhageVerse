@@ -1,0 +1,16 @@
+result*/
+pipeline_output/
+logs/
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.fasta
+*.fa
+*.fna
+*.bam
+*.sam
+*.kraken
+*.tmp
+__pycache__/
+.DS_Store
